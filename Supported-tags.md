@@ -32,12 +32,12 @@ Block tags starts at the very beginning of line. Block ends when running cursors
 |`block of text....`  | Regular paragraph. Treated as a whole block till the empty line. | `add_paragraph('block of text....')`        |
 |`^text ...`         | Macro style.      | `add_paragraph('text ....',style='macro')`   |
 |`@TOC`               | Table of contents heading. Creates placeholder that needs manual `F9` to fill the data | `add_paragraph('Table of contents', style='TOC Heading')`|      
-|`q' Text`            | Quote `Text`      | `add_paragraph('Text',style='Quote')
-|`1. Text`, `2. Text`, `3. Text` | Ordered list item `Text`. Number means indentation level | __TBD__ |
-|`a. Text`, `b. Text`, `c. Text` | Unordered list item `Text`. First character means indentation level | __TBD__ |
+|`q' Text`            | Quote `Text`      | `add_paragraph('Text',style='Quote')`|
+|`1. Text`, `2. Text`, `3. Text` | Ordered list item `Text`. Number means indentation level | `add_paragraph('Text', style='List Number')`,`add_paragraph('Text, style='List Number 1')`,`add_paragraph('Text, style='List Number 2')` |
+|`* Text`, `** Text`, `*** Text` | Bulleted list item `Text`. Amount of `*` character means indentation level | `add_paragraph('Text', style='List Bullet')`,`add_paragraph('Text, style='List Bullet 1')`,`add_paragraph('Text, style='List Bullet 2')`|
 |`\| text \| text \| ...\| `| Table | |
-|`--`                 | Page break        |  |
-|`!image` , !`image@caption` | Image with optional caption | |
+|`--`                 | Page break        |  `doc.add_page_break()` |
+|`!image` , `!image!x!y` | Image with optional `x` and `y` size in cm | `doc.add_picture('image')`, `doc.add_picture('image',width=Cm(x),height=Cm(y)` |
  
 ## Inlines
 
