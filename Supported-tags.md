@@ -35,6 +35,7 @@ Block tags starts at the very beginning of line. Block ends when running cursors
 |`q' Text`            | Quote `Text`      | `add_paragraph('Text',style='Quote')
 |`1. Text`, `2. Text`, `3. Text` | Ordered list item `Text`. Number means indentation level | __TBD__ |
 |`a. Text`, `b. Text`, `c. Text` | Unordered list item `Text`. First character means indentation level | __TBD__ |
+|`\| text \| text \| ...\| `| Table | |
 |`--`                 | Page break        |  |
 |`!image` , !`image@caption` | Image with optional caption | |
  
