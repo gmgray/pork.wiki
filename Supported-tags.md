@@ -28,7 +28,7 @@ Block tags starts at the very beginning of line. Block ends when running cursors
 |:------------------- |:------------------|:-------------------------------------------|
 |`+++ Text`           | Title _Text_      | `add_paragraph('Text',style='Title')`      |
 |`++++++ Text`        | Subtitle _Text_   | `add_paragraph('Text',style='Subtitle)`    |
-|`# Text` .. `######` | Header _Text_     | `add_heading('Text',level=(amount of x))`  |
+|`# Text` .. `######` | Header _Text_     | `add_heading('Text',level=(amount of #))`  |
 |`block of text....`  | Regular paragraph. Treated as a whole block till the empty line. | `add_paragraph('block of text....')`        |
 |`^text ...`         | Macro style.      | `add_paragraph('text ....',style='macro')`   |
 |`@TOC`               | Table of contents heading. Creates placeholder that needs manual `F9` to fill the data | `add_paragraph('Table of contents', style='TOC Heading')`|      
